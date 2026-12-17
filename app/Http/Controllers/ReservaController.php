@@ -19,16 +19,8 @@ class ReservaController extends Controller
      * Show the form for creating a new resource.
      */
     protected function create(array $data)
-    {
-        $user = User::create([
-            'name' => $data['name'],
-            'email' => $data['email'],
-            'password' => Hash::make($data['password']),
-        ]);
-
-        $user->assignRole('user');
-
-        return $user;
+    {    
+        //
     }
 
     /**
