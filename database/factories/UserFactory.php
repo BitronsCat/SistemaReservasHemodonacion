@@ -29,6 +29,17 @@ class UserFactory extends Factory
             'email' => fake()->unique()->safeEmail(),
             'email_verified_at' => now(),
             'password' => static::$password ??= Hash::make('password'),
+
+            // El faker elige un enum
+            'blood_type' => fake()->randomElement([
+                'A+', 'A-', 'B+', 'B-',
+                'AB+', 'AB-', 'O+', 'O-'
+            ]),
+
+            'last_donation_date' => fake()->optional(0.7)->dateTimeBetween('-1 year', 'now'),
+
+            'last_login_at' => fake()->optional(0.8)->dateTimeBetween('-30 days', 'now'),
+
             'remember_token' => Str::random(10),
         ];
     }

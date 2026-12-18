@@ -31,6 +31,8 @@ class Reserva extends Model
             'fecha' => 'date',
         ];
     }
+    
+    protected $hidden = [];
 
     // Una reserva pertenece a un usuario
     public function user(): BelongsTo
