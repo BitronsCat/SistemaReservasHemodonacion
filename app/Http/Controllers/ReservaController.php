@@ -12,7 +12,9 @@ class ReservaController extends Controller
      */
     public function index()
     {
-        //
+        // De momento se muestran todas las reservas, gestionar para solo mostrar las de un usuario.
+        $reservas = Reserva::all();
+        return view('reservation.index')->with(['reservas' => $reservas]);
     }
 
     /**
@@ -20,7 +22,7 @@ class ReservaController extends Controller
      */
     protected function create(array $data)
     {    
-        //
+        return view('reservation.create');
     }
 
     /**

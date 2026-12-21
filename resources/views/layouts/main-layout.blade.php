@@ -40,22 +40,22 @@
                         <li><b>Inicio</b></li>
                     </a>
                     <!-- TODO: Añadir el resto de links -->
-                    <a href="{{-- route('inicio') --}}">
+                    <a href="{{ route('requisitos') }}">
                         <li><b>¿Quién puede donar?</b></li>
                     </a>
-                    <a href="{{-- route('inicio') --}}">
+                    <a href="{{ route('quienes-somos') }}">
                         <li><b>Contacto</b></li>
                     </a>
                     {{-- EXCLUSIVO USUARIOS REGISTRADOS --}}
-                    <a href="{{-- route('inicio') --}}">
+                    <a href="{{ route('reservas.create') }}">
                         <li><b>Reservar cita</b></li>
                     </a>
-                    <a href="{{-- route('inicio') --}}">
+                    <a href="{{ route('reservas.index') }}">
                         <li><b>Mis reservas</b></li>
                     </a>
                     {{-- EXCLUSIVO ADMINISTRADORES --}}
                     <a href="{{-- route('inicio') --}}">
-                        <li><b>Panel de administración</b></li>
+                        <li><b>Panel de administración - WIP (falta url)</b></li>
                     </a>
                 </ul>
             </nav>
