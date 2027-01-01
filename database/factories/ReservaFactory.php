@@ -19,7 +19,7 @@ class ReservaFactory extends Factory
     public function definition(): array
     {
         return [
-            // Necesitamos el ID del Usuario
+            // Necesitamos el ID del Usuario, ya que están relacionados
             'user_id' => User::factory(),
 
             'fecha' => fake()->dateTimeBetween('now', '+2 months')->format('Y-m-d'),
